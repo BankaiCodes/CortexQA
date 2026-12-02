@@ -1,0 +1,10 @@
+pytest
+pytest-xdist
+playwright
+pytest-playwright
+pytest-html
+requests
+pydantic
+locust
+google-genai
+python-dotenv
