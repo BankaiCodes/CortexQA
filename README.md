@@ -1,11 +1,6 @@
 # 🛡️ CortexQA — AI-Augmented End-to-End Test Automation Framework
 
-[![CortexQA CI](https://github.com)](https://github.com)
-![Python](https://shields.io)
-![Playwright](https://shields.io)
-![Pytest](https://shields.io)
-![Locust](https://shields.io)
-
+**`CI/CD: GitHub Actions Passing`** · **`Python 3.12+`** · **`Playwright`** · **`Pytest`** · **`Pydantic`** · **`Locust`** · **`Gemini AI Triage`**
 
 
 **CortexQA** is a full-stack, production-grade QA automation framework combining **Web UI Automation**, **REST API Contract Validation**, **Performance Load Testing**, and **Automated AI Bug Triage** inside a continuous **GitHub Actions CI/CD** pipeline.
