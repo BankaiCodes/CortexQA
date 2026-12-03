@@ -1,5 +1,10 @@
 # 🛡️ CortexQA — AI-Augmented End-to-End Test Automation Framework
 
+[![CortexQA CI](https://github.com)](https://github.com)
+![Python](https://shields.io)
+![Playwright](https://shields.io)
+![Pytest](https://shields.io)
+![Locust](https://shields.io)
 
 
 
